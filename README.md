@@ -12,8 +12,6 @@
 
 - 👨‍💻 All of my projects are available at [https://linktr.ee/akudimanaQQQQversionnorealid](https://linktr.ee/akudimanaQQQQversionnorealid)
 
-- 📫 How to reach me **belajarbarengkian@gmail.com**
-
 - 📄 Know about my experiences [https://github.com/akudimanaQQQQ](https://github.com/akudimanaQQQQ)
 
 - ⚡ Fun fact **I dyslexia**
