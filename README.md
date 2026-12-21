@@ -16,7 +16,7 @@
 
 - ⚡ Fun fact **I dyslexia**
 
-- ⚡ My Goals: Make a Linux distro for Server or Desktop
+- ⚡ My Goals: **Make a Linux distro for Server or Desktop**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
